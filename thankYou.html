@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sovg‘alaringiz | Registon</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:," />
+  <style>*{margin:0;padding:0;box-sizing:border-box}@font-face{font-family:Archivo Fallback;src:local("Arial Bold"),local("Roboto Bold"),local("Arial");size-adjust:117%}html{-webkit-text-size-adjust:100%}body{font:500 16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0d0b0a;background:#f7ede1}.btn{display:block;width:100%;padding:27px 12px;border:0;border-radius:20px;background:linear-gradient(90deg,#fb7230,#f29e3e);box-shadow:inset 0 -3px #d9731f66;color:#fff;font:800 clamp(17px,5.5vw,24px)/1.15 "Archivo Expanded","Archivo Fallback",sans-serif;text-align:center;text-decoration:none;text-transform:uppercase;white-space:nowrap;cursor:pointer}.gift{overflow-x:hidden;background:#d04c1a;color:#fff}.thanks{max-width:480px;min-height:100vh;margin:0 auto;padding:48px 20px 0;text-align:center}.thanks__title{font:800 clamp(27px,8.4vw,40px)/1.12 "Archivo Expanded","Archivo Fallback",sans-serif;text-transform:uppercase}.thanks__text{max-width:22em;margin:14px auto 22px;font-size:18px;font-weight:600}.thanks__btn{background:#ffc53a;box-shadow:inset 0 -3px #d99a1488;color:#2a1206}.thanks__img{display:block;width:calc(100% + 40px);height:auto;margin:-6px -20px 0;-webkit-mask:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000),linear-gradient(#0000,#000 14%,#000 86%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000),linear-gradient(#0000,#000 14%,#000 86%,#0000);mask-composite:intersect}[hidden]{display:none!important}</style>
+  <link rel="preload" href="./fonts/ArchivoExpanded-ExtraBold-Subset.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./css/main.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="./css/main.css" />
+  </noscript>
+</head>
+
+<body class="gift">
+  <main class="thanks">
+    <div role="status">
+      <h1 class="thanks__title" id="statusTitle">Arizangiz<br />yuborilmoqda</h1>
+      <p class="thanks__text" id="statusText">Bir necha soniya kuting, sahifani yopmang.</p>
+    </div>
+    <button class="btn thanks__btn" id="retry" type="button" hidden>Qayta yuborish</button>
+    <a class="btn thanks__btn" id="telegram" hidden>Sovg‘ani olish</a>
+    <img class="thanks__img" id="photo" src="./images/sovga-rahmat.avif" alt="Qo‘lida sovg‘a qutisi ushlagan qiz" width="720" height="779" loading="lazy" decoding="async" hidden />
+  </main>
+  <script src="./js/thankYou.js" defer></script>
+  <!-- Meta Pixel Code -->
+  <script defer>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" loading="lazy" decoding="async" src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+</body>
+
+</html>
