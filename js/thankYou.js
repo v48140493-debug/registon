@@ -1,6 +1,6 @@
 // Havolalarni faqat qo'shtirnoqlar orasiga qo'ying
-const SHEET_URL = "";
-const TELEGRAM_URL = "";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbx5MgFcv1FA7fnSTD96HKDhJ1Z38G1L3jiXXEaBlP0DhUyV4r3FUljutFl_Max7HoJb2Q/exec";
+const TELEGRAM_URL = "https://t.me/ona_tili_Haydarov";
 
 const title = document.getElementById("statusTitle");
 const text = document.getElementById("statusText");
