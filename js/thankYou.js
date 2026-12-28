@@ -17,6 +17,12 @@ function show(heading, message, failed) {
 }
 
 async function sendFormData() {
+  if (!SHEET_URL) {
+    // Havola qo'yilmaguncha hech narsa yuborilmaydi
+    localStorage.removeItem("formData");
+    show("Sovg‘alaringiz tayyor!", "Test versiya: ma’lumotingiz yuborilmadi va saqlanmadi.", false);
+    return;
+  }
   const raw = localStorage.getItem("formData");
   if (raw) {
     retry.disabled = true;
